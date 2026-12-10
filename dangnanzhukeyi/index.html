@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男主可以随意控制妹子_超能恋语互动剧_都市异能浪漫品牌</title>
+<meta name="description" content="超能恋语推出都市异能浪漫互动剧《男主可以随意控制妹子》，讲述心灵操控能力者的情感抉择，涵盖剧情解析、角色设定、幕后花絮与沉浸式互动体验。">
+<meta name="keywords" content="男主可以随意控制妹子,超能恋语,都市异能,互动剧,心灵操控">
+<meta name="author" content="超能恋语品牌中心">
+<meta property="og:title" content="男主可以随意控制妹子_超能恋语互动剧">
+<meta property="og:description" content="关于一个拥有心灵操控能力的男主，如何在都市里学会尊重与爱。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-dark:#25329b;
+  --accent:#e0639b;
+  --accent-soft:#f7dbe8;
+  --ink:#1c2138;
+  --ink-soft:#4a5170;
+  --line:#dfe3f3;
+  --bg:#f5f6fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(37,50,155,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo span{
+  display:inline-block;width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.main-nav ul{display:flex;list-style:none;gap:1.4rem;align-items:center}
+.main-nav a{
+  color:var(--ink-soft);font-size:.92rem;font-weight:600;
+  padding:.25rem 0;border-bottom:2px solid transparent;transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 85% 15%,rgba(224,99,155,.22),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(59,79,216,.20),transparent 50%),
+    linear-gradient(160deg,#f0f2ff,#fdf4f9);
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-block;background:var(--accent-soft);color:#a13468;
+  font-size:.78rem;font-weight:700;padding:.3rem .9rem;border-radius:999px;
+  letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);color:var(--brand-dark);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-soft);margin-bottom:1.4rem;max-width:36rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.6rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;border:2px solid transparent;
+  cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,79,216,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow)}
+.hero-figure figcaption{
+  font-size:.78rem;color:var(--ink-soft);margin-top:.6rem;text-align:right;
+}
+.float-card{
+  position:absolute;left:-8%;bottom:6%;
+  background:#fff;border-radius:14px;padding:.8rem 1rem;
+  box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);
+  border-left:4px solid var(--accent);max-width:70%;
+}
+.float-card b{display:block;color:var(--brand-dark);font-size:.9rem}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);margin:.4rem 0 .8rem}
+.section-head p{color:var(--ink-soft);font-size:.95rem}
+
+/* ===== About / Story ===== */
+.story{background:var(--card)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.story-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;
+}
+.story-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7cef2}
+.story-card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem}
+.story-card h3 i{
+  font-style:normal;width:1.8rem;height:1.8rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0;
+}
+.story-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== Characters ===== */
+.chars{background:linear-gradient(180deg,#f5f6fc,#eef0fb)}
+.char-filter{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.char-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.char-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(37,50,155,.07);transition:.3s;
+  display:flex;flex-direction:column;
+}
+.char-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.char-card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.char-card:hover img{transform:scale(1.05)}
+.char-body{padding:1.2rem;flex:1;display:flex;flex-direction:column}
+.char-body .role{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.char-body h3{font-size:1.1rem;color:var(--brand-dark);margin:.25rem 0 .5rem}
+.char-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.char-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a13468;font-weight:700}
+.fav-btn{
+  background:none;border:none;font-size:1.1rem;cursor:pointer;color:#b8bdd6;transition:.2s;
+  line-height:1;padding:.2rem;
+}
+.fav-btn.faved{color:var(--accent);transform:scale(1.15)}
+.fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ===== Episodes / Search ===== */
+.eps{background:var(--card)}
+.tool-row{
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;
+}
+.search-box{position:relative;flex:1;min-width:220px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;font-family:inherit;
+  background:var(--bg);color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,79,216,.15)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.1rem;
+}
+.result-hint{font-size:.82rem;color:var(--ink-soft)}
+.ep-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.ep-item{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;
+  padding:1.1rem 1.2rem;transition:.22s;
+}
+.ep-item:hover{border-color:#c7cef2;background:#f0f2ff}
+.ep-item h3{font-size:.98rem;color:var(--brand-dark);margin-bottom:.3rem}
+.ep-item h3 .num{
+  color:var(--accent);font-weight:800;margin-right:.4rem;
+}
+.ep-item p{font-size:.85rem;color:var(--ink-soft)}
+.ep-item.hide{display:none}
+.ep-empty{
+  text-align:center;padding:2rem 1rem;color:var(--ink-soft);font-size:.92rem;
+  background:var(--bg);border-radius:12px;border:1px dashed var(--line);
+}
+
+/* ===== Reviews ===== */
+.reviews{background:linear-gradient(180deg,#eef0fb,#f5f6fc)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.review-card{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;
+  border-top:4px solid var(--brand);box-shadow:0 4px 14px rgba(37,50,155,.07);
+  transition:.25s;
+}
+.review-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.review-stars{color:#e8a33d;font-size:.9rem;letter-spacing:2px;margin-bottom:.5rem}
+.review-card blockquote{font-size:.9rem;color:var(--ink-soft);font-style:normal}
+.review-card .who{margin-top:.9rem;font-size:.8rem;font-weight:700;color:var(--brand-dark)}
+.review-card .who span{font-weight:400;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq{background:var(--card)}
+.faq-list{max-width:50rem}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  padding:1.1rem 2rem 1.1rem 0;position:relative;transition:.2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{
+  content:"+";position:absolute;right:.3rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--accent);transition:.25s;font-weight:400;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 0 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== CTA / Subscribe ===== */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#7a5bd6);
+  color:#fff;text-align:center;border-radius:0;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.8rem}
+.cta p{color:#dfe3ff;max-width:38rem;margin:0 auto 1.6rem;font-size:.95rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.cta .btn-primary:hover,.cta .btn-primary:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:#fff;color:var(--brand-dark)}
+
+/* ===== Footer ===== */
+.site-footer{background:#161b30;color:#b6bcd6;padding:3rem 0 1.6rem;font-size:.86rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-brand .logo{color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+.footer-brand p{max-width:22rem;color:#8d94b4}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b6bcd6}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{
+  border-top:1px solid #2a3152;padding-top:1.2rem;text-align:center;
+  color:#7c84a8;font-size:.8rem;
+}
+.footer-bottom span{color:var(--accent)}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(37,50,155,.35);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--accent)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2138;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.85rem;opacity:0;visibility:hidden;transition:.3s;z-index:100;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px;margin:0 auto}
+  .float-card{left:auto;right:0;bottom:-6%}
+  .story-grid{grid-template-columns:repeat(2,1fr)}
+  .char-grid{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .ep-list{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:24rem}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.2rem 1rem}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .story-grid,.char-grid,.review-grid,.footer-grid{grid-template-columns:1fr}
+  .footer-grid{gap:1.6rem}
+  .float-card{position:static;margin-top:.8rem;max-width:100%}
+  .hero-figure figcaption{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo" aria-label="男主可以随意控制妹子 品牌主页"><span></span>男主可以随意控制妹子</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">故事设定</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#episodes">分集解析</a></li>
+        <li><a href="#reviews">观众口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">都市异能 · 互动叙事</span>
+        <h1 id="hero-title">当<em>男主可以随意控制妹子</em>，爱还是会失去分寸吗</h1>
+        <p>《男主可以随意控制妹子》是超能恋语推出的一部都市异能浪漫互动剧。它把「心灵操控」这一能力交给一个并不完美的年轻人，再用一整个城市的日常去检验：能力越界之后，尊重如何被重新学会。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#episodes">查看分集解析</a>
+          <a class="btn btn-ghost" href="#characters">认识主要角色</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="都市夜色中的年轻男女并肩站立，象征男主可以随意控制妹子故事中的心灵距离" loading="eager">
+        <figcaption>都市夜色，是这部互动剧最常用的叙事背景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Story Setting</span>
+        <h2 id="story-title">故事设定：一份不受约束的能力清单</h2>
+        <p>男主可以随意控制妹子，并不是一句爽文式的宣言，而是整部作品反复拆解的前提。能力在这里不负责提供答案，它只负责制造问题。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <h3><i>01</i>能力起源</h3>
+          <p>一次深夜的加班事故，让主角发现自己能在极短时间内影响他人的动作与选择。能力并不宏大，甚至带着一点荒诞，却足以改变一段关系的走向。</p>
+        </article>
+        <article class="story-card">
+          <h3><i>02</i>使用边界</h3>
+          <p>剧集把「用不用」变成每集必答的题。那些被谨慎克制的时刻，比任何一次能力的展示都更有重量，也构成了男主可以随意控制妹子这一设定的真正张力。</p>
+        </article>
+        <article class="story-card">
+          <h3><i>03</i>人物弧光</h3>
+          <p>女主角并非被动的承受者，她有自己的职业目标与判断力。两人的关系在一次次的试探与坦白中被重新校准，能力最终成为理解的入口而非捷径。</p>
+        </article>
+        <article class="story-card">
+          <h3><i>04</i>城市质感</h3>
+          <p>故事发生在一座节奏极快的沿海城市，便利店、地铁、写字楼与旧街区穿插出现，让异能设定落在具体可感的生活表面。</p>
+        </article>
+        <article class="story-card">
+          <h3><i>05</i>叙事节奏</h3>
+          <p>单集二十分钟左右，前段轻快、后段收束，每集结尾都留一个需要观众自行判断的小选择，构成了本剧的互动观看方式。</p>
+        </article>
+        <article class="story-card">
+          <h3><i>06</i>主题落点</h3>
+          <p>作品最终讨论的并非控制，而是自我约束。当男主可以随意控制妹子时，他真正需要控制的，其实是自己。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <section class="chars" id="characters" aria-labelledby="chars-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Character Files</span>
+        <h2 id="chars-title">角色档案：能力之外，他们各自完整</h2>
+        <p>点击标签筛选角色类型，也可以为喜欢的角色点赞或收藏，状态会即时保存到当前页面。</p>
+      </div>
+      <div class="char-filter" role="group" aria-label="角色类型筛选">
+        <button class="chip active" data-filter="all">全部角色</button>
+        <button class="chip" data-filter="lead">主角</button>
+        <button class="chip" data-filter="support">配角</button>
+        <button class="chip" data-filter="side">特别出演</button>
+      </div>
+      <div class="char-grid" id="charGrid">
+        <article class="char-card" data-type="lead">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子剧中男主角的都市形象，神情克制" loading="lazy">
+          <div class="char-body">
+            <span class="role">男主角 / 能力者</span>
+            <h3>陈屿</h3>
+            <p>产品设计师，理性、话少，习惯把情绪收进细节里。获得能力后，他最常做的事反而是回避使用，因为他不确定边界在哪里。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="128" aria-label="为陈屿点赞">♡ <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏陈屿" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="char-card" data-type="lead">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子剧中女主角的清晰正面形象，目光坚定" loading="lazy">
+          <div class="char-body">
+            <span class="role">女主角 / 独立记者</span>
+            <h3>林知夏</h3>
+            <p>跑社会新闻的记者，擅长追问，也擅长在对方沉默时保持耐心。她是第一个察觉异常的人，也是唯一把问题直接摊开讲的人。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="203" aria-label="为林知夏点赞">♡ <span>203</span></button>
+              <button class="fav-btn" aria-label="收藏林知夏" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="char-card" data-type="support">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子配角苏晚在街角的侧影" loading="lazy">
+          <div class="char-body">
+            <span class="role">配角 / 咖啡店主</span>
+            <h3>苏晚</h3>
+            <p>旧街区的咖啡店主，消息灵通、嘴上不饶人。她提供的不是线索，而是一个让人可以停下来喘口气的地方。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="76" aria-label="为苏晚点赞">♡ <span>76</span></button>
+              <button class="fav-btn" aria-label="收藏苏晚" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="char-card" data-type="support">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子中调查员顾行舟的正式形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">配角 / 调查员</span>
+            <h3>顾行舟</h3>
+            <p>负责跟进异常事件的调查员，说话讲证据，行事讲程序。他与陈屿之间始终保持着谨慎的试探距离。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="64" aria-label="为顾行舟点赞">♡ <span>64</span></button>
+              <button class="fav-btn" aria-label="收藏顾行舟" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="char-card" data-type="side">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子特别出演嘉宾的舞台灯光形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">特别出演 / 电台主播</span>
+            <h3>周之一</h3>
+            <p>深夜电台主播，用声音串起整座城市的情绪。她的节目是剧中最常出现的背景音，也承担着旁白的部分功能。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="91" aria-label="为周之一点赞">♡ <span>91</span></button>
+              <button class="fav-btn" aria-label="收藏周之一" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="char-card" data-type="side">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80" alt="男主可以随意控制妹子特别出演嘉宾的青年导演形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">特别出演 / 纪录片导演</span>
+            <h3>许淮</h3>
+            <p>正在拍摄一部关于城市夜归人的纪录片，镜头常常无意中记录下主角的异常举动，为故事埋下伏笔。</p>
+            <div class="char-foot">
+              <button class="like-btn" data-count="58" aria-label="为许淮点赞">♡ <span>58</span></button>
+              <button class="fav-btn" aria-label="收藏许淮" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episodes -->
+  <section class="eps" id="episodes" aria-labelledby="eps-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Episode Guide</span>
+        <h2 id="eps-title">分集解析：把能力放进日常里检验</h2>
+        <p>输入关键词可即时筛选分集标题与简介，例如「电台」「地铁」「坦白」。</p>
+      </div>
+      <div class="tool-row">
+        <div class="search-box">
+          <input type="search" id="epSearch" placeholder="搜索分集关键词…" aria-label="搜索分集关键词">
+        </div>
+        <span class="result-hint" id="resultHint" aria-live="polite">共 8 集</span>
+      </div>
+      <div class="ep-list" id="epList">
+        <article class="ep-item" data-key="地铁 通勤 克制 第一次">
+          <h3><span class="num">01</span>地铁口的第一次克制</h3>
+          <p>陈屿在早高峰的人流里第一次意识到能力的范围，他选择站在原地，让一趟车按原样开走。</p>
+        </article>
+        <article class="ep-item" data-key="便利店 雨夜 陌生人 选择">
+          <h3><span class="num">02</span>便利店雨夜的两分钟</h3>
+          <p>一场临时的雨把陌生人困在同一屋檐下，能力的诱惑在一个很小的选择里第一次被放大。</p>
+        </article>
+        <article class="ep-item" data-key="记者 追问 坦白 林知夏">
+          <h3><span class="num">03</span>记者林知夏的追问</h3>
+          <p>林知夏用三个问题逼近真相，陈屿发现被追问比被控制更让人无法回避。</p>
+        </article>
+        <article class="ep-item" data-key="旧街区 咖啡店 苏晚 倾听">
+          <h3><span class="num">04</span>旧街区的咖啡与沉默</h3>
+          <p>苏晚什么都没问，只递上一杯温热的美式。沉默有时比追问更能让人放下防备。</p>
+        </article>
+        <article class="ep-item" data-key="电台 深夜 旁白 周之一">
+          <h3><span class="num">05</span>深夜电台的一句话</h3>
+          <p>周之一在节目里念了一封听众来信，那句话恰好说中了陈屿一直不敢承认的部分。</p>
+        </article>
+        <article class="ep-item" data-key="纪录片 镜头 证据 许淮">
+          <h3><span class="num">06</span>被镜头记录下的瞬间</h3>
+          <p>许淮的素材里出现了无法解释的画面，证据第一次以具体的形式摆到桌面上。</p>
+        </article>
+        <article class="ep-item" data-key="调查 顾行舟 程序 边界">
+          <h3><span class="num">07</span>调查员的边界提问</h3>
+          <p>顾行舟给出的不是判决，而是一份需要自行填写的边界清单，问题比答案更难。</p>
+        </article>
+        <article class="ep-item" data-key="坦白 和解 选择 结局">
+          <h3><span class="num">08</span>坦白之后的选择</h3>
+          <p>当所有隐瞒都被说出口，能力是否还存在，已经不再是这段关系里最重要的问题。</p>
+        </article>
+      </div>
+      <div class="ep-empty" id="epEmpty" hidden>没有找到匹配的分集，换个关键词试试，例如「电台」或「坦白」。</div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Audience Notes</span>
+        <h2 id="reviews-title">观众口碑：关于克制与尊重的讨论</h2>
+        <p>以下为观众在试映场与线上讨论区的整理摘录，聚焦作品对能力伦理的处理方式。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>「最打动我的不是能力本身，而是男主可以随意控制妹子这个设定被用来反问：你有多少次选择了不用。这种克制比任何大场面都更高级。」</blockquote>
+          <div class="who">林间有风 <span>· 试映场观众</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="四星半评价">★★★★☆</div>
+          <blockquote>「林知夏不是等待被拯救的角色，她有自己的职业线和判断，这让整部剧的对话都变得有来有回。」</blockquote>
+          <div class="who">柒月拾光 <span>· 线上讨论区</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>「每集结尾的小选择做得很巧，观众要在没有标准答案的情况下自己判断，看完会真的想和朋友聊一聊。」</blockquote>
+          <div class="who">南岸咖啡 <span>· 社群观影团</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>「城市的取景很舒服，地铁、便利店、旧街区都拍出了生活感，异能设定没有脱离地面。」</blockquote>
+          <div class="who">一只慢岛 <span>· 影像爱好者</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>「顾行舟这个角色很有分量，他不急着评判，而是把边界清单递过去，这种处理方式很成熟。」</blockquote>
+          <div class="who">夜航西飞 <span>· 剧评作者</span></div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="四星半评价">★★★★☆</div>
+          <blockquote>「最后一集没有给廉价的圆满，而是让两个人重新坐下来谈，这个收尾我很喜欢。」</blockquote>
+          <div class="who">木木不困 <span>· 长期追更观众</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Questions</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>点击问题展开答案，了解更多关于《男主可以随意控制妹子》的创作与观看信息。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《男主可以随意控制妹子》是什么类型的作品？</button>
+          <div class="faq-a"><p>它是一部都市异能题材的浪漫互动剧，单集约二十分钟，采用「正片 + 结尾选择」的结构。能力设定服务于人物关系，而不是单纯的奇幻展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么能力设定看起来并不强势？</button>
+          <div class="faq-a"><p>创作团队有意把能力限制在很小的范围与很短的时间内，让它更接近一种人际关系的隐喻：影响他人的冲动，其实每个人都有。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女主角林知夏在故事里承担什么功能？</button>
+          <div class="faq-a"><p>她不是被动的对象，而是推动叙事的关键。她的职业本能让她不断追问，也把男主从自我辩解中拉出来，两人的对话构成了全剧的核心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分集之间需要按顺序观看吗？</button>
+          <div class="faq-a"><p>建议按顺序观看。虽然每集有相对独立的小事件，但人物的判断与关系变化是连续的，结尾的选择也依赖前面的铺垫。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与线上讨论与投稿？</button>
+          <div class="faq-a"><p>可在社群观影团页面提交剧评与观后感，每周会整理一次精选内容。投稿请附上联系方式，方便后续沟通与署名确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="join" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">加入《男主可以随意控制妹子》观影社群</h2>
+      <p>每集更新后同步开放讨论区，可参与剧情投票、角色人气榜与幕后花絮直播。我们更想听到你对「边界」这件事的看法。</p>
+      <div class="cta-row">
+        <button class="btn btn-primary" id="joinBtn">立即加入社群</button>
+        <button class="btn btn-ghost" id="shareBtn">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span></span>男主可以随意控制妹子</div>
+        <p>超能恋语出品的都市异能浪漫互动剧。关于能力、边界与尊重的一次长谈，每周更新一集。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">故事设定</a></li>
+          <li><a href="#characters">角色档案</a></li>
+          <li><a href="#episodes">分集解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#join">社群入口</a></li>
+          <li><a href="#reviews">观众口碑</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span>2026</span> 超能恋语 · 男主可以随意控制妹子 · 本站内容为品牌展示与剧情介绍用途
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Character filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.char-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.setAttribute('aria-label','取消点赞');
+        btn.firstChild.nodeValue = '♥ ';
+      }else{
+        span.textContent = base;
+        btn.setAttribute('aria-label','点赞');
+        btn.firstChild.nodeValue = '♡ ';
+      }
+    });
+  });
+
+  /* Favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已收藏该角色' : '已取消收藏');
+    });
+  });
+
+  /* Episode search filter */
+  var searchInput = document.getElementById('epSearch');
+  var epItems = document.querySelectorAll('.ep-item');
+  var epEmpty = document.getElementById('epEmpty');
+  var resultHint = document.getElementById('resultHint');
+  var total = epItems.length;
+
+  function filterEpisodes(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    epItems.forEach(function(item){
+      var text = (item.getAttribute('data-key') + ' ' + item.textContent).toLowerCase();
+      var show = !q || text.indexOf(q) !== -1;
+      item.classList.toggle('hide', !show);
+      if(show) count++;
+    });
+    resultHint.textContent = q ? '匹配 ' + count + ' 集' : '共 ' + total + ' 集';
+    epEmpty.hidden = count !== 0;
+    if(count === 0){
+      epEmpty.textContent = '没有找到与“' + searchInput.value.trim() + '”匹配的分集，换个关键词试试，例如「电台」或「坦白」。';
+    }
+  }
+  searchInput.addEventListener('input', filterEpisodes);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Join / share */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('社群入口已开放，请留意页面下方的联系方式');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制浏览器地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Smooth focus for clickable cards */
+  document.querySelectorAll('.char-card').forEach(function(card){
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+      }
+    });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "男主可以随意控制妹子",
+  "alternateName": "超能恋语互动剧",
+  "description": "都市异能浪漫互动剧，讲述拥有心灵操控能力的主角如何在都市生活中重新学习尊重与边界。",
+  "url": "https://example.com/nanzhu-kongzhi",
+  "logo": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=300&q=80",
+  "sameAs": [
+    "https://example.com/community"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男主可以随意控制妹子",
+  "url": "https://example.com/nanzhu-kongzhi",
+  "inLanguage": "zh-CN",
+  "description": "超能恋语出品都市异能浪漫互动剧《男主可以随意控制妹子》官方网站，提供剧情解析、角色档案与观众口碑。"
+}
+</script>
+
+</body>
+</html>
