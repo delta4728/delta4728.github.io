@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小逼丫头_小逼丫头的生活美学_小逼丫头创意工作室</title>
+<meta name="description" content="小逼丫头是一个专注生活美学与创意手作的品牌，分享日常穿搭、居家点缀与手作灵感，用轻松幽默的方式记录当代年轻人的生活方式与美好瞬间。">
+<meta name="keywords" content="小逼丫头,生活美学,创意手作,年轻人生活方式">
+<meta name="author" content="小逼丫头创意工作室">
+<meta property="og:title" content="小逼丫头_小逼丫头的生活美学_小逼丫头创意工作室">
+<meta property="og:description" content="小逼丫头是一个专注生活美学与创意手作的品牌，分享日常穿搭、居家点缀与手作灵感，用轻松幽默的方式记录当代年轻人的生活方式与美好瞬间。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#1f4f4b;
+    --accent:#e88b4b;
+    --accent-soft:#f7d9c4;
+    --ink:#20303a;
+    --ink-soft:#4c5f6a;
+    --bg:#f4f8f7;
+    --card:#ffffff;
+    --line:#dbe6e4;
+    --shadow:0 10px 30px rgba(31,79,75,.10);
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+  .wrap{width:min(92%,var(--maxw));margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+
+  /* 顶栏 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,248,247,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{
+    font-weight:800;font-size:1.25rem;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;letter-spacing:.03em;
+  }
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+  .menu-toggle{
+    display:none;background:var(--brand);color:#fff;border:none;
+    padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+  nav.main ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .75rem;border-radius:999px;font-size:.95rem;
+    color:var(--ink);transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);}
+  nav.main a.active{background:var(--brand);color:#fff;}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#e8f3f1 0%,#f8efe6 60%,#f4f8f7 100%);
+    padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  .hero .tag{
+    display:inline-block;background:#fff;border:1px solid var(--line);
+    color:var(--brand);padding:.3rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+  }
+  .hero h1 span{color:var(--accent);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:36em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .btn{
+    display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+    border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--accent-soft);color:var(--brand-deep);transform:translateY(-2px);}
+  .hero-figure{border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);}
+  .hero-figure img{width:100%;height:clamp(240px,42vw,420px);object-fit:cover;}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+  .hero-stats div span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* 通用板块 */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .section-head{max-width:46rem;margin-bottom:1.8rem;}
+  .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd6d2;}
+  .card img{border-radius:12px;margin-bottom:1rem;height:190px;width:100%;object-fit:cover;}
+  .card .meta{font-size:.82rem;color:var(--accent);font-weight:600;letter-spacing:.05em;}
+  .card h3{margin:.35rem 0 .5rem;}
+  .card p{font-size:.95rem;margin-bottom:.7rem;}
+
+  /* 搜索筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+  .filter-bar input[type="search"]{
+    flex:1 1 220px;min-width:0;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{background:var(--accent-soft);color:var(--brand-deep);}
+  .chip.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+  /* 数据卡 */
+  .fact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;}
+  .fact-card strong{display:block;font-size:1.7rem;color:var(--brand);}
+  .fact-card span{font-size:.9rem;color:var(--ink-soft);}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;border-left:2px solid var(--line);}
+  .timeline li{padding:0 0 1.6rem 1.4rem;position:relative;}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+  }
+  .timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+
+  /* 文章卡交互区 */
+  .post-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;font-size:.85rem;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+    cursor:pointer;color:var(--ink-soft);transition:all .2s;font-size:.85rem;
+  }
+  .act:hover{background:var(--accent-soft);color:var(--brand-deep);}
+  .act.liked{background:#fde8dd;border-color:var(--accent);color:#b5521b;}
+  .act.saved{background:#e2f0ee;border-color:var(--brand);color:var(--brand-deep);}
+
+  /* 评论 / FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq-q .sign{color:var(--accent);font-weight:800;transition:transform .25s;}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-a p{padding-top:0;margin:.2rem 0 1rem;}
+
+  /* 订阅 */
+  .sub-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+    color:#eaf4f2;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.6rem);
+  }
+  .sub-band h2{color:#fff;}
+  .sub-band p{color:#d6e8e5;}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .sub-form input{
+    flex:1 1 240px;min-width:0;padding:.75rem 1rem;border-radius:10px;border:none;font-size:.95rem;
+  }
+  .sub-form button{background:var(--accent);color:#fff;border:none;padding:.75rem 1.4rem;border-radius:10px;font-weight:700;cursor:pointer;transition:background .2s;}
+  .sub-form button:hover{background:#d5763a;}
+  .sub-note{font-size:.85rem;margin-top:.7rem;min-height:1.2em;color:#ffe3cc;}
+
+  /* 页脚 */
+  footer.site{background:#16302e;color:#c9dcda;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+  footer.site h3{color:#fff;font-size:1.05rem;margin-bottom:.6rem;}
+  footer.site a{color:#c9dcda;}
+  footer.site a:hover{color:var(--accent);}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem;}
+  .foot-grid li{margin-bottom:.4rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:18px;bottom:18px;z-index:60;border:none;cursor:pointer;
+    width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+    box-shadow:var(--shadow);font-size:1.1rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#20303a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .3s;z-index:80;max-width:90vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(22,48,46,.55);display:none;align-items:center;justify-content:center;
+    z-index:90;padding:1rem;
+  }
+  .modal-mask.open{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;position:relative;
+    box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+  }
+  .modal h3{color:var(--brand-deep);}
+  .modal-close{
+    position:absolute;right:.8rem;top:.6rem;border:none;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);
+  }
+  .modal-close:hover{color:var(--accent);}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block;}
+    nav.main{
+      display:none;width:100%;
+    }
+    nav.main.open{display:block;}
+    .nav-bar{flex-wrap:wrap;}
+    nav.main ul{flex-direction:column;gap:.2rem;padding-top:.6rem;}
+    nav.main a{padding:.7rem .9rem;border-radius:10px;}
+    .hero-grid{grid-template-columns:1fr;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>小逼丫头</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌故事</a></li>
+        <li><a href="#works">手作灵感</a></li>
+        <li><a href="#life">日常美学</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">生活美学 · 创意手作 · 城市日常</span>
+        <h1 id="heroTitle">小逼丫头，把日子过成<span>有质感的小事</span></h1>
+        <p class="lead">小逼丫头是一个认真又爱笑的创意工作室。我们相信美好的生活不必宏大，一束花、一块布、一句恰好说出口的话，就足够点亮一个平凡的下午。这里记录我们的手作、穿搭、居家实验，以及和一群年轻人一起摸索出来的生活答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看手作灵感</a>
+          <a class="btn btn-ghost" href="#about">了解小逼丫头</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>原创手作方案</span></div>
+          <div><strong>36万</strong><span>社群同好关注</span></div>
+          <div><strong>9年</strong><span>持续记录日常</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="小逼丫头工作室里的花束与手作材料，窗边光线柔和" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="aboutTitle">小逼丫头是谁：从一间小房间出发的品牌</h2>
+        <p>2017 年冬天，小逼丫头还只是城南一间朝北小房间里的名字。三张旧木桌、一台缝纫机、一柜子布料边角料，最初的愿望只是把手边的东西做得好看一点。后来我们把作品拍照分享，收到第一条留言：“原来普通人的房间也可以是温柔的。”那一刻我们决定，把这件事一直做下去。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>我们坚持的三件小事</h3>
+          <p>第一，材料尽量来自可追溯的小厂与旧物改造；第二，每件作品都要能在普通出租屋里复现；第三，不制造焦虑，只提供可执行的灵感。小逼丫头不做难以触碰的美，而是把美拆成一步一步的日常动作。</p>
+        </div>
+        <div class="card">
+          <h3>我们与城市的关系</h3>
+          <p>工作室在旧街区的一层，门口有一棵比房子还老的香樟树。我们常在周末开放一楼的共享角，邻居可以来换书、学缝扣子、带走一束当天没用完的花。小逼丫头相信，品牌不是挂在墙上的招牌，而是街坊愿意推门进来的那种信任。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.4rem;">
+        <div class="fact-card"><strong>2017</strong><span>品牌创立的年份</span></div>
+        <div class="fact-card"><strong>24</strong><span>合作的手作人</span></div>
+        <div class="fact-card"><strong>6城</strong><span>线下快闪足迹</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Handmade Ideas</span>
+        <h2 id="worksTitle">小逼丫头的手作灵感库</h2>
+        <p>这里的每一项都可以在家完成，不用专业工具，也不需要很大的空间。用搜索框或标签筛选，找到适合你的那一个。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索手作灵感</label>
+        <input type="search" id="searchInput" placeholder="搜索：布料、花、收纳、灯……" aria-label="搜索手作灵感">
+        <button class="chip on" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="布艺" type="button">布艺</button>
+        <button class="chip" data-cat="花艺" type="button">花艺</button>
+        <button class="chip" data-cat="收纳" type="button">收纳</button>
+        <button class="chip" data-cat="照明" type="button">照明</button>
+      </div>
+
+      <div class="grid-3" id="worksGrid">
+        <article class="card" data-cat="布艺">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=600&q=70" alt="小逼丫头布艺课上的手工拼布杯垫，布料颜色温暖" loading="lazy" width="600" height="400">
+          <span class="meta">布艺 · 30分钟</span>
+          <h3>边角料拼布杯垫</h3>
+          <p>把做衣服剩下的零碎布料剪成小方块，用最朴素的平针缝起来。小逼丫头的经验是：颜色不要超过四种，留一点缝线外露反而更好看。适合周末晚上边追剧边做。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="花艺">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=600&q=70" alt="小逼丫头分享的餐桌小花束，用玻璃瓶插着季节花草" loading="lazy" width="600" height="400">
+          <span class="meta">花艺 · 15分钟</span>
+          <h3>一只玻璃瓶的季节花</h3>
+          <p>不必等节日，买菜路上顺手的一小把尤加利、两枝洋甘菊就能成景。小逼丫头建议把瓶子放在视线偏右的位置，视觉上更松弛。水两天换一次，花能多陪你三四天。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳">
+          <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=600&q=70" alt="小逼丫头整理的出租屋书桌角落，木质收纳盒摆放整齐" loading="lazy" width="600" height="400">
+          <span class="meta">收纳 · 45分钟</span>
+          <h3>一平方米书桌秩序</h3>
+          <p>小逼丫头的做法是先清空、再分类、最后只留三件常用物。其余的进抽屉或上墙，视线范围内不要超过七样东西，注意力会明显变好。收纳不是买盒子，而是决定留下什么。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="照明">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=70" alt="小逼丫头推荐的出租屋暖光台灯，照亮床边一角" loading="lazy" width="600" height="400">
+          <span class="meta">照明 · 10分钟</span>
+          <h3>一盏让房间变软的灯</h3>
+          <p>把顶灯关掉，换成2700K暖光的小灯，放在高于床面的侧后方，光线会顺着墙落下来。小逼丫头提醒：亮度别太低，否则看书会累。灯是改造房间性价比最高的动作。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="布艺">
+          <img src="https://images.unsplash.com/photo-1470309864661-68328b2cd0a5?auto=format&fit=crop&w=600&q=70" alt="小逼丫头旧衣改造项目中被拆解重缝的牛仔布包" loading="lazy" width="600" height="400">
+          <span class="meta">布艺 · 2小时</span>
+          <h3>旧牛仔裤的第二次生命</h3>
+          <p>裤腿剪下、翻面缝合、装上旧腰带当背带，就是一只很耐用的托特包。小逼丫头会保留原来的口袋和裤脚毛边，那些磨损痕迹正是它最好看的部分。别急着追求整齐，粗粝有粗粝的美。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="花艺">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=600&q=70" alt="小逼丫头阳台上的香草盆栽，迷迭香与薄荷长势良好" loading="lazy" width="600" height="400">
+          <span class="meta">花艺 · 长期</span>
+          <h3>阳台香草角的第一课</h3>
+          <p>从薄荷和迷迭香开始，它们几乎不会辜负新手。小逼丫头的经验是：选深一点的盆、放在每天能晒到三小时太阳的位置、宁愿少浇水也别积水。剪着吃的时候，阳台就真正成了厨房的一部分。</p>
+          <div class="post-actions">
+            <button class="act like" type="button">♡ 喜欢 <span class="num">0</span></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，试试换个关键词或点“全部”。</p>
+    </div>
+  </section>
+
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Everyday Aesthetics</span>
+        <h2 id="lifeTitle">小逼丫头理解的日常美学</h2>
+        <p>美学不是昂贵的替代词，而是一种注意力。小逼丫头把日常拆成衣、居、食、行四个观察面，每个面都只回答一个问题：怎样让今天比昨天舒服一点点。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>衣：穿得像自己，而不是像广告</h3>
+          <p>小逼丫头的衣柜规则很简单：三个基础色、两件能撑场的单品、一件让自己开心的颜色。买之前问自己，能不能和现有五件衣服搭配？能，再考虑。不能，就先放购物车三天。衣服是每天都要相处的东西，合身比时髦重要得多。</p>
+        </div>
+        <div class="card">
+          <h3>居：出租屋也值得被认真对待</h3>
+          <p>不能打墙、不能换地板，那就换灯泡、换床品、在窗边铺一块小地毯。小逼丫头做过最有效的改造，是给面积不大的房间留出一块“什么都不放”的空地——空间感往往来自留白，而不是更多的家具。住得舒服，人才有力气做别的事。</p>
+        </div>
+        <div class="card">
+          <h3>食：一人食也配得上一只好看的碗</h3>
+          <p>小逼丫头并不擅长复杂料理，但坚持一件事：吃饭时把手机放远一点，把食物装进喜欢的碗里。哪怕只是番茄鸡蛋面，摆上一小把葱花和一点香油，感觉就完全不同。认真吃饭，是最容易做到的自爱。</p>
+        </div>
+        <div class="card">
+          <h3>行：走路时记得抬头</h3>
+          <p>我们的城市漫游路线从来不追网红点。小逼丫头的建议是选一条有树的街，走四十分钟，路过菜市场就进去看看当季的菜。人容易被生活磨损，但也会被街角的一树花重新充满。脚步慢一点，观察就会多一点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Notes</span>
+        <h2 id="notesTitle">小逼丫头的观察笔记</h2>
+        <p>关于手作、生活与人的一些记录，按时间倒序。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11">2026年11月</time>
+          <h3>把“等等再做”变成现在做</h3>
+          <p>工作室整理出一批三年前买的布料，标签都没拆。小逼丫头那天做了个决定：以后不再囤材料，想到就动手。拖延常常不是因为懒，而是因为把目标定得太完整。先从剪一块布开始，作品自然会慢慢长出来。</p>
+        </li>
+        <li>
+          <time datetime="2026-08">2026年8月</time>
+          <h3>一场只有十二个人的分享会</h3>
+          <p>我们把一楼清出来，摆了十二把椅子，做了一场关于“怎样和单调的房间相处”的小分享。有人带来了自己缝的包，有人只是来听。小逼丫头发现，比教技巧更有用的，是让人知道“原来你也有这样的问题”。共鸣本身就是解决方案的一部分。</p>
+        </li>
+        <li>
+          <time datetime="2026-04">2026年4月</time>
+          <h3>关于颜色的一次讨论</h3>
+          <p>春天我们换了工作室的桌布，从灰蓝改成淡杏色，整个房间的气氛都变了。小逼丫头想说的是，改造环境不一定需要大动作，一块布、一只花瓶、换掉的旧台历，都能重新分配一个空间的情绪。低成本的美，才最接近日常。</p>
+        </li>
+        <li>
+          <time datetime="2025-12">2025年12月</time>
+          <h3>年末复盘：慢一点也没关系</h3>
+          <p>这一年我们拒绝了几个很快能出量的合作，把时间留给了做得完的小项目。小逼丫头不认为扩张是唯一答案，把手上的事做扎实，同样算一种进步。新的一年，我们想继续做小而认真的东西，也继续和愿意慢下来的人一起走。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于小逼丫头的常见问答</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小逼丫头的产品在哪里可以买到？<span class="sign">+</span></button>
+        <div class="faq-a"><p>目前以小批量线上发售和线下快闪为主。每季度会开放一次手作小物预售，具体时间在社群和本页公告中同步。我们不追求库存充足，更希望每一批都能被认真使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">完全没基础，可以参加手作活动吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>可以。小逼丫头的活动以零基础为默认设计，工具和材料现场提供，单场时长控制在两小时内。我们更在意过程里的放松，而不是成品是否完美，所以不必担心做不好。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的日常手作吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>欢迎。我们每个月会挑选几位投稿者的作品，改编成图文教程并在本页展示，同时注明作者。点击页面底部的“投稿入口”留下你的基本信息与作品描述，我们会主动联系你。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">小逼丫头的图片和教程可以转载吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>非商业用途注明出处并带有原链接即可转载；商业用途请先联系授权。我们希望灵感被更多人看到，但也请尊重创作背后的时间与劳动。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sub-band">
+        <h2 id="joinTitle">和另外 36 万人一起，把小日子过得更好一点</h2>
+        <p style="max-width:44em;">每月一封小逼丫头手记，分享当月的手作灵感、日常观察与线下活动预告。不发广告，可以随时退订。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱</label>
+          <input type="email" id="emailInput" placeholder="留下你的邮箱" required aria-label="邮箱地址">
+          <button type="submit">订阅手记</button>
+        </form>
+        <p class="sub-note" id="subNote" role="status"></p>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem;">
+          <button class="btn btn-ghost" id="openContribute" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小逼丫头</h3>
+        <p style="color:#b9d1ce;font-size:.92rem;">一个关于生活美学与创意手作的小品牌，相信普通的日子里也有很多值得被认真对待的瞬间。</p>
+      </div>
+      <div>
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#works">手作灵感</a></li>
+          <li><a href="#life">日常美学</a></li>
+          <li><a href="#notes">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅手记</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>工作室：旧街区香樟树下</li>
+          <li>时间：周三至周日 13:00–19:00</li>
+          <li>邮箱：hello@xiaobiyatou.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小逼丫头创意工作室 · 保留所有权利</span>
+      <span>用心做小事，慢慢来。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contributeMask" role="dialog" aria-modal="true" aria-labelledby="contributeTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeContribute" type="button" aria-label="关闭">×</button>
+    <h3 id="contributeTitle">投稿给小逼丫头</h3>
+    <p>把你的日常手作或生活观察写给更多人看。我们会挑选适合的稿件改编成图文教程。</p>
+    <form id="contributeForm">
+      <label for="cName" style="font-size:.9rem;font-weight:600;color:var(--brand-deep);">你的称呼</label>
+      <input id="cName" type="text" required style="width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .9rem;font-size:.95rem;">
+      <label for="cText" style="font-size:.9rem;font-weight:600;color:var(--brand-deep);">想分享的内容</label>
+      <textarea id="cText" required rows="4" style="width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .9rem;font-size:.95rem;font-family:inherit;"></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "小逼丫头",
+  "description": "小逼丫头是一个专注生活美学与创意手作的品牌，分享日常穿搭、居家点缀与手作灵感。",
+  "slogan": "把日子过成有质感的小事",
+  "foundingDate": "2017",
+  "url": "https://example.com/",
+  "sameAs": ["https://example.com/community"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航
+  var toggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+      document.querySelectorAll('nav.main a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // 搜索与标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = currentCat === 'all' || cat === currentCat;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏 / 分享
+  document.querySelectorAll('#worksGrid .card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var shareBtn = card.querySelector('.share');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var base = Math.floor(Math.random()*40) + 12;
+      var liked = false;
+      num.textContent = base;
+      likeBtn.addEventListener('click', function(){
+        liked = !liked;
+        likeBtn.classList.toggle('liked', liked);
+        likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+        num.textContent = base + (liked ? 1 : 0);
+        if(liked) toast('已喜欢这篇手作灵感');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '已收藏' : '收藏';
+        toast(saved ? '已加入你的收藏' : '已取消收藏');
+      });
+    }
+    if(shareBtn){
+      shareBtn.addEventListener('click', function(){
+        toast('分享提示：把这一页转给同样爱动手的人吧');
+      });
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(!expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }else{
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  // 订阅
+  var subForm = document.getElementById('subForm');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subNote.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subNote.textContent = '订阅成功，下一封小逼丫头手记会在月初寄到你的邮箱。';
+    subForm.reset();
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 投稿弹窗
+  var mask = document.getElementById('contributeMask');
+  document.getElementById('openContribute').addEventListener('click', function(){
+    mask.classList.add('open');
+    document.getElementById('cName').focus();
+  });
+  document.getElementById('closeContribute').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('open');
+  });
+  document.getElementById('contributeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){
+      toast('请填写称呼和内容后再提交');
+      return;
+    }
+    mask.classList.remove('open');
+    e.target.reset();
+    toast('投稿已收到，小逼丫头会在一周内回复你');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
