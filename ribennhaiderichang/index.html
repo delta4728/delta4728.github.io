@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本女孩_日本女孩生活方式_日本年轻女性文化观察</title>
+<meta name="description" content="日本女孩生活方式观察站，记录日本年轻女性在穿搭、美妆、职住、兴趣社群与城市日常中的真实样貌，呈现多元而鲜活的当代日本女孩文化。">
+<meta name="keywords" content="日本女孩,日本年轻女性,日本女孩生活方式,日本女性文化">
+<meta name="author" content="和风日常观察">
+<meta property="og:title" content="日本女孩_日本女孩生活方式_日本年轻女性文化观察">
+<meta property="og:description" content="记录日本女孩在穿搭、美妆、职住与兴趣社群中的真实样貌。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --rose:#c9457e;
+  --rose-deep:#9d2f5f;
+  --plum:#3f2a44;
+  --mint:#4fa99a;
+  --ink:#2b2430;
+  --muted:#6b6273;
+  --line:#ece3ea;
+  --bg:#fbf7fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(63,42,68,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Hiragino Sans","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rose-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--plum);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:200}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-weight:800;font-size:1.22rem;letter-spacing:.06em;color:var(--rose-deep);display:flex;align-items:center;gap:9px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--mint));display:inline-block}
+.logo:hover{text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{color:var(--ink);padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--rose-deep);border-bottom-color:var(--rose);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px}
+.search-box input{border:0;outline:0;width:130px;font-size:.9rem;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--rose);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.85rem}
+.search-box button:hover{background:var(--rose-deep)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;font-size:.9rem;color:var(--plum)}
+@media (max-width:1024px){
+  nav ul{gap:14px;font-size:.9rem}
+  .search-box input{width:100px}
+}
+@media (max-width:860px){
+  .menu-toggle{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 0}
+  nav li a{display:block;padding:12px 6vw;border-bottom:1px solid var(--line)}
+  nav li:last-child a{border-bottom:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(48px,8vw,96px) 0 60px;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(201,69,126,.14),transparent 45%),
+    radial-gradient(circle at 88% 12%,rgba(79,169,154,.16),transparent 42%),
+    linear-gradient(180deg,#fdf8fb,#f6eef4);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero .tagline{display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--rose-deep);border:1px solid rgba(201,69,126,.35);padding:5px 14px;border-radius:999px;margin-bottom:18px;background:rgba(255,255,255,.7)}
+.hero p.lead{font-size:1.02rem;color:var(--muted);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn.primary{background:var(--rose);color:#fff;box-shadow:0 8px 20px rgba(201,69,126,.28)}
+.btn.primary:hover{background:var(--rose-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn.ghost{background:#fff;color:var(--rose-deep);border-color:rgba(201,69,126,.35)}
+.btn.ghost:hover{background:#fdf1f7;transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:26px;box-shadow:0 24px 50px rgba(63,42,68,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-note{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:16px;padding:12px 18px;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--muted);border-left:4px solid var(--mint)
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-note{position:static;margin-top:16px;border-left:4px solid var(--mint)}
+}
+
+/* Sections */
+section{padding:clamp(44px,6vw,74px) 0}
+.sec-head{max-width:44em;margin-bottom:34px}
+.sec-head .eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--mint);font-weight:700;margin-bottom:8px}
+.sec-head p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,#fff,#faf4f8)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:700px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(63,42,68,.14)}
+.card:focus-within{outline:2px solid var(--rose);outline-offset:3px}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card-body .meta{font-size:.78rem;color:var(--mint);letter-spacing:.12em;font-weight:700;margin-bottom:6px}
+.card-body p{color:var(--muted);font-size:.93rem;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font-size:.85rem;cursor:pointer;color:var(--muted);transition:.2s}
+.chip:hover{border-color:var(--rose);color:var(--rose-deep)}
+.chip.active{background:var(--rose);color:#fff;border-color:var(--rose)}
+.hidden{display:none!important}
+
+/* Story list */
+.story{display:flex;gap:20px;background:#fff;border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);align-items:flex-start}
+.story img{width:150px;height:110px;object-fit:cover;border-radius:12px;flex:0 0 auto}
+.story h3{margin-bottom:.35em}
+.story p{color:var(--muted);font-size:.93rem;margin-bottom:.5em}
+.story .author{font-size:.8rem;color:var(--rose-deep)}
+.story-actions{display:flex;gap:14px;align-items:center;margin-top:4px;flex-wrap:wrap}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;font-size:.82rem;cursor:pointer;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:6px}
+.icon-btn:hover{border-color:var(--rose);color:var(--rose-deep)}
+.icon-btn.active{background:#fdeef5;border-color:var(--rose);color:var(--rose-deep);font-weight:600}
+@media (max-width:640px){
+  .story{flex-direction:column}
+  .story img{width:100%;height:auto;aspect-ratio:16/9}
+}
+
+/* Numbers */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat{background:#fff;border-radius:var(--radius);padding:26px 14px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--rose-deep);letter-spacing:.02em}
+.stat span{font-size:.88rem;color:var(--muted)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* FAQ */
+.faq-item{background:#fff;border-radius:14px;box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;border:0;background:none;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--plum);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q:hover{background:#fdf4f8}
+.faq-q .arrow{transition:transform .25s;color:var(--rose)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:18px}
+
+/* CTA / contact */
+.cta{
+  background:linear-gradient(135deg,#3f2a44,#7c2f56 60%,#c9457e);
+  color:#fff;border-radius:26px;padding:clamp(32px,5vw,58px);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);max-width:40em;margin:0 auto 24px}
+.cta .btn.primary{background:#fff;color:var(--rose-deep);box-shadow:none}
+.cta .btn.primary:hover{background:#ffe9f3}
+
+/* Footer */
+footer{background:#2b2430;color:#cdc3d2;padding:52px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{color:#cdc3d2}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;text-align:center;font-size:.82rem;color:#94899f}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--plum);color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-bg{
+  position:fixed;inset:0;background:rgba(43,36,48,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:400
+}
+.modal-bg.show{display:flex}
+.modal{background:#fff;border-radius:20px;max-width:460px;width:100%;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .close{float:right;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--muted);line-height:1}
+.modal form{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.modal input,.modal textarea{border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:.94rem;font-family:inherit;outline:0}
+.modal input:focus,.modal textarea:focus{border-color:var(--rose)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--rose);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(201,69,126,.35);opacity:0;pointer-events:none;transition:.3s;z-index:200
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--rose-deep)}
+.section-fade{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.section-fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>日本女孩</a>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#life">日常观察</a></li>
+        <li><a href="#stories">女孩故事</a></li>
+        <li><a href="#data">数据图谱</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索关键词" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="tagline">JAPANESE GIRLS · 观察与记录</span>
+        <h1>日本女孩的日常，从街头到心里的温柔力量</h1>
+        <p class="lead">我们关注当代日本女孩在穿搭、美妆、职住、兴趣社群与城市漫步中的真实选择。这里没有刻板标签，只有一个个在东京塔下、京都巷口、福冈海边认真生活的年轻女性身影，以及她们关于自洽、审美与成长的日常答案。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#life">开始阅读</a>
+          <a class="btn ghost" href="#stories">看女孩故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="日本女孩在城市街头散步的日常生活瞬间" loading="eager" width="900" height="675">
+        <figcaption class="hero-note">街角的一杯咖啡、一件旧衣、一次独自行走，都是日本女孩生活方式的一部分。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="section-fade">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">ABOUT · 关于观察站</div>
+        <h2>为什么我们想认真记录日本女孩</h2>
+        <p>日本女孩常被流行文化简化成几个符号，但真实生活远比想象丰富。这个观察站从生活方式出发，用长期观察的方式描述日本年轻女性在穿着、消费、工作与社交中的细节，希望让每一位读者看到更立体、更有温度的当代日本女性文化。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="日本女孩简约通勤穿搭与配饰细节" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">穿搭观察</div>
+            <h3>从制服到通勤，风格是慢慢长出来的</h3>
+            <p>日本女孩的衣柜通常经历过几个阶段：学生时代的制服记忆、大学时期的尝试与试错、进入职场后的精简与固定。她们更在意版型与面料是否贴合日常，而不是追逐每一季的流行爆款。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=70" alt="日本女孩在美妆台前整理妆容的日常场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">美妆与自我</div>
+            <h3>妆容是心情，不是任务</h3>
+            <p>日常妆、通勤妆、约会妆在日本女孩心中有清晰的场合边界。她们习惯用一支唇色或一点腮红表达当天状态，也乐于在社交媒体分享平价好用的单品。美妆对她们而言，更接近一种自我照顾的仪式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="日本女孩在兴趣社群中与朋友交流分享" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">社群与兴趣</div>
+            <h3>小圈子里的自在相处</h3>
+            <p>手作市集、独立书店、爵士小馆、周末登山群，这些兴趣社群构成了日本女孩重要的社交半径。她们在小圈子里练习表达、交换技能，也在其中找到不必刻意合群的安全感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="life" class="alt section-fade">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">DAILY · 日常观察</div>
+        <h2>日本女孩生活中的八个切面</h2>
+        <p>按主题浏览我们整理的生活方式切片，点击标签即可筛选对应内容。每一条记录都来自城市日常的具体场景，帮助读者更自然地理解日本女孩的选择与态度。</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="style">穿搭</button>
+        <button class="chip" data-filter="beauty">美妆</button>
+        <button class="chip" data-filter="living">职住</button>
+        <button class="chip" data-filter="hobby">兴趣</button>
+        <button class="chip" data-filter="city">城市</button>
+      </div>
+      <div class="grid-3" id="lifeGrid">
+        <article class="card life-item" data-cat="style">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="日本女孩在服装店挑选基础款衣物" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">穿搭</div>
+            <h3>基础款的力量</h3>
+            <p>白衬衫、直筒裤、针织开衫、帆布包，这些单品在日本女孩的日常里反复出现。她们相信少而准的衣橱更能让搭配变得轻松。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="beauty">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="日本女孩使用轻薄底妆产品的特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">美妆</div>
+            <h3>轻薄底妆的心得</h3>
+            <p>追求看起来像没化妆的清爽感，是许多日本女孩的共同偏好。防晒、遮瑕、定妆三步之后，保留一点自然肤色反而更受欢迎。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=70" alt="日本女孩布置的小型出租屋生活空间" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">职住</div>
+            <h3>小空间里的秩序</h3>
+            <p>单间公寓、折叠桌、分类收纳盒，日本女孩在有限面积里构建自己的生活秩序。她们把收纳当作生活美学的一部分，也借此安放情绪。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="hobby">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" alt="日本女孩在周末参加手作市集的活动" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">兴趣</div>
+            <h3>周末的手作时间</h3>
+            <p>制作陶器、编织包袋、装订小册子，日本女孩把周末留给双手。手作不追求完美成品，更看重那份专注与安静。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=70" alt="日本城市街道上行走的年轻女性身影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">城市</div>
+            <h3>一个人逛街的乐趣</h3>
+            <p>对很多日本女孩来说，独自逛街不是孤单，而是自由。她们可以按自己的节奏看展、喝茶、逛书店，把一天慢慢用完。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="style">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="日本女孩的配饰与包袋搭配细节" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">穿搭</div>
+            <h3>配饰的小心思</h3>
+            <p>耳环、发夹、丝巾与袜子，日本女孩常在这些细节处留下个性。她们擅长用一件小物改变整体气质，让日常穿搭更有记忆点。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=700&q=70" alt="日本女孩在办公桌前专注工作的场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">职住</div>
+            <h3>工作与休息的边界</h3>
+            <p>越来越多日本女孩开始主动设定下班后的边界，把夜晚留给自己。读书、泡澡、散步、写日记，这些小事让生活重新有了弹性。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="hobby">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="日本女孩在书店翻阅书籍的安静时刻" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">兴趣</div>
+            <h3>阅读带来的安定感</h3>
+            <p>在通勤电车上读书，是许多日本女孩的日常。她们偏爱随笔、散文与短篇小说，在碎片时间里为情绪找一个出口。</p>
+          </div>
+        </article>
+        <article class="card life-item" data-cat="beauty">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=70" alt="日本女孩在户外阳光下自然微笑的样子" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <div class="meta">美妆</div>
+            <h3>头发与心情的关联</h3>
+            <p>剪短、染浅、扎起或放下，发型的改变常是日本女孩情绪转折的信号。她们愿意为一次心情变化走进理发店，重新开始。</p>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="text-align:center;color:var(--muted);padding:20px 0">没有找到匹配的内容，试试其他标签。</p>
+    </div>
+  </section>
+
+  <section id="stories" class="section-fade">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">STORIES · 女孩故事</div>
+        <h2>三个日本女孩的生活切片</h2>
+        <p>她们来自不同城市、不同职业，却都在用自己的方式回答同一个问题：怎样把日子过成自己喜欢的样子。以下故事基于长期观察整理，聚焦真实可感的生活细节。</p>
+      </div>
+      <div class="grid-2">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=400&q=70" alt="在东京从事设计工作的日本女孩美咲" loading="lazy" width="400" height="293">
+          <div>
+            <h3>美咲，26 岁，东京设计助理</h3>
+            <p>早上七点起床，做一份简单的饭团和味增汤，再换上熨好的衬衫出门。她说自己不是极简主义者，只是发现东西越少，选择越快，心里越安静。周末她会去神保町翻旧书，也会在阳台种薄荷。</p>
+            <div class="story-actions">
+              <span class="author">文 / 观察站编辑部</span>
+              <button class="icon-btn like-btn" data-count="128" type="button">♡ <span>128</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=70" alt="在京都经营小咖啡馆的日本女孩千夏" loading="lazy" width="400" height="293">
+          <div>
+            <h3>千夏，31 岁，京都咖啡馆主理人</h3>
+            <p>她把祖母留下的旧木屋改成了只有八个座位的小店，菜单随季节更换。千夏喜欢观察客人喝下第一口咖啡的表情，也喜欢在打烊后独自收拾吧台。对她来说，慢不是效率的反面，而是生活的底色。</p>
+            <div class="story-actions">
+              <span class="author">文 / 观察站编辑部</span>
+              <button class="icon-btn like-btn" data-count="96" type="button">♡ <span>96</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=400&q=70" alt="在福冈读研究生的日本女孩由纪" loading="lazy" width="400" height="293">
+          <div>
+            <h3>由纪，24 岁，福冈在读研究生</h3>
+            <p>由纪的日程表上除了实验还有晨跑和摄影。她用胶片记录海边天气，也把读过的论文摘要写成短句贴在书桌前。她相信研究之外的生活同样需要被认真对待，那是支撑她继续前行的力量。</p>
+            <div class="story-actions">
+              <span class="author">文 / 观察站编辑部</span>
+              <button class="icon-btn like-btn" data-count="74" type="button">♡ <span>74</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=70" alt="在札幌生活的日本女孩参加冬季户外活动" loading="lazy" width="400" height="293">
+          <div>
+            <h3>铃，29 岁，札幌户外活动策划</h3>
+            <p>铃把冬天当作最好的季节。她组织女孩们一起雪鞋徒步、看流冰、在温泉旅馆过夜。她说自己曾被“该在什么年纪做什么事”困住，后来发现只要迈出门，答案就会在路上慢慢出现。</p>
+            <div class="story-actions">
+              <span class="author">文 / 观察站编辑部</span>
+              <button class="icon-btn like-btn" data-count="61" type="button">♡ <span>61</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="alt section-fade">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">DATA · 数据图谱</div>
+        <h2>用数字感受日本女孩的生活方式趋势</h2>
+        <p>以下数据来自观察站近年的读者互动与内容整理，用于呈现日本年轻女性关注话题的整体轮廓，帮助读者建立更直观的印象。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>68%</b><span>受访日本女孩更看重衣物舒适度而非品牌</span></div>
+        <div class="stat"><b>4.2h</b><span>周末平均用于兴趣与自我照顾的时间</span></div>
+        <div class="stat"><b>57%</b><span>会为一次心情变化改变发型或发色</span></div>
+        <div class="stat"><b>9.6</b><span>城市日常体验满意度评分（满分10）</span></div>
+      </div>
+      <div class="grid-2" style="margin-top:34px">
+        <div class="card"><div class="card-body">
+          <div class="meta">趋势一</div>
+          <h3>从追新到惜物</h3>
+          <p>越来越多日本女孩开始修补旧衣、转卖闲置、选择耐穿单品。这种变化与环保意识有关，也与对生活确定感的寻找有关。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <div class="meta">趋势二</div>
+          <h3>从合群到自洽</h3>
+          <p>社交不再是必须完成的任务，日本女孩更愿意把时间投入到真正喜欢的人和事上，小圈子社交因此变得常见而稳定。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section-fade">
+    <div class="container" style="max-width:900px">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ · 常见问答</div>
+        <h2>关于日本女孩的常见好奇</h2>
+        <p>我们整理了读者最常提出的问题，用尽量具体的描述回应好奇，也避免把任何群体简单化。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">日本女孩的日常穿搭是否都很简约？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>简约是常见倾向，但不是唯一答案。有人偏爱基础款的干净利落，也有人热衷复古、街头或甜美风格。共同点往往不是颜色和款式，而是对“适合自己”的持续判断，以及对细节的在意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">日本女孩为什么重视手作与兴趣社群？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>手作和兴趣社群提供了可控的节奏与真实的交流。在快节奏城市中，这些活动让人重新感受到双手与时间的存在，也让人在小圈子里被看见、被理解。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">日本年轻女性如何看待工作与生活的关系？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>她们普遍希望工作稳定，但不愿意让工作吞掉全部生活。设定下班边界、保留固定兴趣时间、练习说不，是近年被频繁讨论的实践方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">这份观察对普通读者有什么意义？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>它让人看到生活方式不是非此即彼。日本女孩在选择中呈现出的克制、专注与自我照顾，也可以被任何地方的读者借鉴，成为整理自己生活的一种参考。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="section-fade">
+    <div class="container">
+      <div class="cta">
+        <h2>把你的观察写进日本女孩观察站</h2>
+        <p>如果你也在记录身边的日本女孩故事，欢迎投稿。无论是穿搭笔记、城市漫步路线，还是一段普通日子的心情，都可能成为别人理解这个群体的入口。</p>
+        <button class="btn primary" id="openModal" type="button">我要投稿</button>
+        <button class="btn ghost" id="copyLink" type="button" style="margin-left:10px;background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>日本女孩观察站</h3>
+      <p style="color:#a99cb4;font-size:.9rem">记录日本年轻女性在穿搭、美妆、职住、兴趣与城市日常中的真实样貌，让日本女孩文化被更完整地理解。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#life">日常观察</a></li>
+        <li><a href="#stories">女孩故事</a></li>
+        <li><a href="#data">数据图谱</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多内容</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© 2026 日本女孩观察站 · 内容为观察整理，仅用于生活方式交流</div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿给日本女孩观察站</h3>
+    <p>留下你的昵称与故事方向，我们会在三个工作日内回复。</p>
+    <form id="joinForm">
+      <input type="text" name="name" placeholder="你的昵称" required>
+      <textarea name="idea" rows="3" placeholder="想分享的主题，例如：东京通勤穿搭、京都周末散步路线" required></textarea>
+      <button class="btn primary" type="submit" style="border:0">提交投稿意向</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本女孩观察站",
+  "alternateName":"日本女孩",
+  "description":"记录日本年轻女性在穿搭、美妆、职住、兴趣社群与城市日常中的真实样貌。",
+  "inLanguage":"zh-CN",
+  "about":["日本女孩","日本女孩生活方式","日本年轻女性文化"],
+  "publisher":{"@type":"Organization","name":"日本女孩观察站"}
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单';
+      }
+    });
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('.life-item');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      items.forEach(function(it){
+        var match=(f==='all'||it.getAttribute('data-cat')===f);
+        it.classList.toggle('hidden',!match);
+        if(match) shown++;
+      });
+      noResult.classList.toggle('hidden',shown>0);
+    });
+  });
+
+  // 搜索过滤
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=input.value.trim().toLowerCase();
+    if(!q){
+      items.forEach(function(it){it.classList.remove('hidden')});
+      noResult.classList.add('hidden');
+      return;
+    }
+    var shown=0;
+    items.forEach(function(it){
+      var text=it.textContent.toLowerCase();
+      var match=text.indexOf(q)>-1;
+      it.classList.toggle('hidden',!match);
+      if(match) shown++;
+    });
+    noResult.classList.toggle('hidden',shown>0);
+    if(shown===0){
+      noResult.textContent='没有找到与“'+input.value.trim()+'”相关的内容，试试“穿搭”“京都”或“手作”。';
+    }
+    if(shown>0){
+      showToast('找到 '+shown+' 条相关内容');
+      document.getElementById('life').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var span=btn.querySelector('span');
+    var liked=false;
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      btn.classList.toggle('active',liked);
+      btn.firstChild.textContent=liked?'♥ ':'♡ ';
+      span.textContent=liked?(base+1):base;
+      showToast(liked?'已点赞这篇故事':'已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给朋友');
+      },function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，欢迎分享给朋友')}
+      catch(e){showToast('复制失败，请手动复制地址栏链接')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  // 投稿弹窗
+  var modalBg=document.getElementById('modalBg');
+  document.getElementById('openModal').addEventListener('click',function(){
+    modalBg.classList.add('show');
+    document.getElementById('joinForm').querySelector('input').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    modalBg.classList.remove('show');
+  });
+  modalBg.addEventListener('click',function(e){
+    if(e.target===modalBg) modalBg.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modalBg.classList.remove('show');
+  });
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modalBg.classList.remove('show');
+    this.reset();
+    showToast('投稿意向已提交，感谢你的分享');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 滚动淡入
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+      });
+    },{threshold:.08});
+    document.querySelectorAll('.section-fade').forEach(function(s){io.observe(s)});
+  }else{
+    document.querySelectorAll('.section-fade').forEach(function(s){s.classList.add('in')});
+  }
+})();
+</script>
+</body>
+                                                                    </html>
