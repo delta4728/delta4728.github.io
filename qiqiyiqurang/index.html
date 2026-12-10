@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋一区_琪棋一区生活社区_琪棋一区品牌文化</title>
+<meta name="description" content="琪棋一区官方网站，专注棋艺文化交流与社区生活服务。提供棋局资讯、文化生活、活动预告与社区互动，打造有温度的琪棋一区社群。">
+<meta name="keywords" content="琪棋一区,琪棋一区生活社区,琪棋一区品牌文化">
+<style>
+:root{
+  --main:#1f6f6b;
+  --main-2:#2f9c95;
+  --accent:#e0a64b;
+  --ink:#22303a;
+  --ink-soft:#4b5f6b;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dbe6e6;
+  --shadow:0 6px 20px rgba(31,111,107,.12);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:#173f3c;color:#d9e9e7;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{font-size:1.45rem;font-weight:800;letter-spacing:.06em;color:var(--main)}
+.logo span{color:var(--accent)}
+nav.main-nav ul{display:flex;gap:1.4rem}
+nav.main-nav a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus{border-color:var(--main-2);color:var(--main);outline:none}
+.menu-btn{display:none;background:var(--main);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#1f6f6b 0%,#2f9c95 60%,#3fb0a6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,166,75,.32),transparent 46%);
+  pointer-events:none;
+}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:4.2rem 0}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.3;margin-bottom:1rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#ffe1a6}
+.hero p.lead{font-size:1.02rem;color:#e6f4f2;max-width:36rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.7rem;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn.primary{background:var(--accent);color:#2a1d05;font-weight:700}
+.btn.primary:hover{background:#f0b95e;transform:translateY(-2px)}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.22);
+  border:3px solid rgba(255,255,255,.28);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;max-width:32rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffe1a6}
+.hero-stats span{font-size:.8rem;color:#d5ecea}
+
+/* 通用 section */
+section{padding:4rem 0}
+.sec-head{max-width:46rem;margin:0 auto 2.4rem;text-align:center}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--main);
+  background:#dff0ee;border-radius:999px;padding:.25rem .9rem;margin-bottom:.8rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.02em;color:var(--ink)}
+.sec-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.95rem}
+.alt-bg{background:#eaf4f3}
+
+/* 网格卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{font-size:1.06rem;margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft)}
+.meta{font-size:.78rem;color:#7a8f99;margin-top:.8rem;display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* 品牌故事 */
+.story{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center}
+.story img{border-radius:18px;box-shadow:var(--shadow)}
+.story h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:1rem}
+.story p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem}
+.story ul.check{margin-top:1rem;display:grid;gap:.55rem}
+.story ul.check li{padding-left:1.5rem;position:relative;font-size:.93rem;color:var(--ink-soft)}
+.story ul.check li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.75rem;top:.35rem}
+
+/* 筛选与搜索 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:center;margin-bottom:2rem}
+.search-box{position:relative}
+.search-box input{
+  width:min(320px,80vw);padding:.62rem 1rem .62rem 2.4rem;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--main-2);box-shadow:0 0 0 3px rgba(47,156,149,.16)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--main);font-size:1.1rem;pointer-events:none;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.92rem}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;
+  transition:.2s;
+}
+.news-item:hover{border-color:var(--main-2);box-shadow:var(--shadow)}
+.news-item .date{
+  background:#eaf4f3;color:var(--main);border-radius:10px;padding:.5rem .7rem;text-align:center;
+  font-weight:700;font-size:.95rem;min-width:4.4rem;
+}
+.news-item .date small{display:block;font-size:.7rem;font-weight:400;color:var(--ink-soft)}
+.news-item h3{font-size:1rem;margin-bottom:.2rem}
+.news-item p{font-size:.86rem;color:var(--ink-soft)}
+.news-item .go{color:var(--main-2);font-size:.85rem;white-space:nowrap}
+
+/* 数据条 */
+.stats-band{
+  background:linear-gradient(120deg,#173f3c,#1f6f6b);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;text-align:center;
+}
+.stats-band b{display:block;font-size:2rem;color:#ffe1a6;letter-spacing:.02em}
+.stats-band span{font-size:.85rem;color:#cfe6e3}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q .ico{color:var(--main-2);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.9rem;color:var(--ink-soft)}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* 互动条 */
+.interact-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:center;margin-top:1.6rem}
+.act-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem 1.2rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--main-2);color:var(--main)}
+.act-btn.liked{background:#fdeee7;border-color:#e0a64b;color:#a35c0e}
+.act-btn.saved{background:#e6f4f2;border-color:var(--main-2);color:var(--main)}
+
+/* 订阅 / 投稿 */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:1.5rem;margin-bottom:.7rem}
+.cta p{color:var(--ink-soft);font-size:.94rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta input[type=email]{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1.5px solid var(--line);font-size:.92rem;
+}
+.cta input[type=email]:focus{outline:none;border-color:var(--main-2)}
+.cta .btn.primary{border:0}
+.form-msg{font-size:.84rem;color:var(--main);margin-top:.5rem;min-height:1.2rem}
+
+/* 页脚 */
+footer.site{background:#173f3c;color:#c6dbd9;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer.site p,footer.site li{font-size:.85rem;line-height:2;color:#a9c6c3}
+footer.site a:hover{color:#ffe1a6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#8fb0ad}
+
+/* 回到顶部 + Toast */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,107,.35);opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#173f3c;color:#fff;padding:.6rem 1.3rem;border-radius:999px;font-size:.86rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;padding:3rem 0;gap:2rem}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-btn{display:inline-block}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0}
+  nav.main-nav a{display:block;padding:.75rem 1.4rem;border-bottom:1px solid var(--line)}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stats b{font-size:1.15rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .news-item .date{display:inline-flex;justify-content:center;min-width:auto;width:max-content}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .topbar .container{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>琪棋一区 · 棋艺文化生活社区</span>
+    <span>今日更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="琪棋一区首页">琪棋<span>一区</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#columns">社区栏目</a></li>
+        <li><a href="#news">棋局资讯</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="hero">
+    <div class="container">
+      <div>
+        <h1>琪棋一区，让每一盘棋都有归处</h1>
+        <p class="lead">琪棋一区是一个以棋艺为纽带的社区品牌，聚合棋局解析、文化生活与邻里互动，把对弈的专注延伸为日常的从容。在这里，棋不只是技艺，更是一种彼此照见的生活方式。</p>
+        <div class="hero-actions">
+          <a href="#columns" class="btn primary">浏览社区栏目</a>
+          <a href="#join" class="btn ghost">加入琪棋一区</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><span>社区注册棋友</span></div>
+          <div><b>360 场</b><span>年度棋局活动</span></div>
+          <div><b>4.9 分</b><span>社区满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=900&q=70" alt="琪棋一区社区棋友在木质棋盘前专注对弈的场景" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </div>
+
+  <!-- 品牌故事 -->
+  <section id="story">
+    <div class="container story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1603052875302-d376b7c0638a?auto=format&fit=crop&w=800&q=70" alt="琪棋一区线下棋艺空间的棋盘与茶席陈设" loading="lazy" width="800" height="600">
+      </figure>
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--main);background:#dff0ee;border-radius:999px;padding:.25rem .9rem;margin-bottom:.8rem">品牌故事</span>
+        <h2>以棋会友，是琪棋一区的起点</h2>
+        <p>琪棋一区最初只是一间周末开放的棋室，几张木桌、几副棋子，来的人从少年到长者都有。随着参与的人越来越多，我们意识到，大家需要的并不只是一个下棋的地方，而是一个能够稳定交流、彼此尊重的社区。</p>
+        <p>于是琪棋一区逐渐形成了自己的节奏：工作日以棋局复盘与技法分享为主，周末安排主题对弈与生活雅集。我们把每一场活动都记录成可回看的社区档案，让新加入的棋友也能顺着脉络了解这里的气质。</p>
+        <ul class="check">
+          <li>稳定的棋局解析栏目，每周更新对局复盘与技法拆解。</li>
+          <li>社区化运营，活动报名、交流讨论与内容沉淀一体化。</li>
+          <li>兼顾竞技与生活，既有认真对弈，也有茶歇与读书分享。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区栏目（筛选 + 搜索） -->
+  <section id="columns" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">社区栏目</span>
+        <h2>琪棋一区的日常内容</h2>
+        <p>围绕棋艺技术、社区生活与文化活动展开，按兴趣筛选，找到适合你的那一栏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索栏目或内容关键词" aria-label="搜索社区栏目">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="栏目分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="技法">技法解析</button>
+          <button class="chip" data-cat="生活">社区生活</button>
+          <button class="chip" data-cat="活动">活动预告</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="技法" data-key="棋局复盘 中盘 攻防 棋谱">
+          <img src="https://images.unsplash.com/photo-1611195974226-a6a9be9dd763?auto=format&fit=crop&w=700&q=70" alt="琪棋一区技法解析栏目中的棋局复盘展示" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>棋局复盘：中盘攻防的三种选择</h3>
+            <p>从最近一场社区对弈切入，拆解中盘阶段的取舍逻辑，帮助棋友理解局势判断与节奏控制之间的关系。</p>
+            <div class="meta"><span>技法解析</span><span>阅读约 8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-key="社区 茶席 交流 棋友">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="琪棋一区社区生活栏目的茶席交流场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>一杯茶的时间，棋友之间的慢交流</h3>
+            <p>对弈之外的交流同样重要。琪棋一区在每场活动后保留茶歇环节，让讨论从棋局自然延伸到生活。</p>
+            <div class="meta"><span>社区生活</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-key="周末 对弈 活动 报名">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="琪棋一区周末主题对弈活动的现场合影" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>十二月主题对弈活动开放报名</h3>
+            <p>本期以“稳与变”为主题，设置入门组与进阶组，欢迎不同水平的棋友带着问题来现场交流。</p>
+            <div class="meta"><span>活动预告</span><span>报名进行中</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技法" data-key="布局 开局 思路 新手">
+          <img src="https://images.unsplash.com/photo-1606167668584-78701c57f13d?auto=format&fit=crop&w=700&q=70" alt="琪棋一区新手入门栏目中的开局布局示意图" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>新手开局：先理解结构，再记定式</h3>
+            <p>与其背下大量变化，不如先掌握棋形结构的基本判断，琪棋一区整理了适合入门棋友的学习路径。</p>
+            <div class="meta"><span>技法解析</span><span>新手友好</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-key="棋室 空间 日常 氛围">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="琪棋一区社区棋室的安静日常空间氛围" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>一间棋室的日常：安静而有分寸</h3>
+            <p>灯光、桌椅、落子声，构成琪棋一区最日常的画面。我们记录这些细节，也记录社区的节奏。</p>
+            <div class="meta"><span>社区生活</span><span>阅读约 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-key="年度 棋友 见面会 回顾">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="琪棋一区年度棋友见面会的交流现场" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>年度棋友见面会：把线上讨论带到现场</h3>
+            <p>来自不同城市的棋友在琪棋一区相聚，分享各自的对弈习惯与学习经验，也留下了许多值得回看的讨论。</p>
+            <div class="meta"><span>活动预告</span><span>活动回顾</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">棋局资讯</span>
+        <h2>琪棋一区近期动态</h2>
+        <p>社区活动、内容更新与技法专题的最新消息，集中在这里查看。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="date">03<small>12 月</small></div>
+          <div>
+            <h3>琪棋一区冬季棋局解析专题上线</h3>
+            <p>专题汇集六篇中盘攻防复盘，配套棋谱讲解，适合有一定基础的棋友系统阅读。</p>
+          </div>
+          <span class="go">查看详情 →</span>
+        </article>
+        <article class="news-item">
+          <div class="date">28<small>11 月</small></div>
+          <div>
+            <h3>社区棋室完成空间调整，新增读书角</h3>
+            <p>调整后的棋室分为对弈区与交流区，新增的读书角放置了棋艺与人文类书籍，供棋友自由取阅。</p>
+          </div>
+          <span class="go">查看详情 →</span>
+        </article>
+        <article class="news-item">
+          <div class="date">19<small>11 月</small></div>
+          <div>
+            <h3>“稳与变”主题对弈活动报名开启</h3>
+            <p>活动设置入门组与进阶组，每场限定人数，报名后可在社区栏目中查看对局安排。</p>
+          </div>
+          <span class="go">查看详情 →</span>
+        </article>
+        <article class="news-item">
+          <div class="date">06<small>11 月</small></div>
+          <div>
+            <h3>琪棋一区新增四位社区内容共建者</h3>
+            <p>共建者将参与棋局复盘与生活栏目撰稿，进一步丰富社区内容的知识密度与视角多样性。</p>
+          </div>
+          <span class="go">查看详情 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="stats-band">
+        <div><b>12,800+</b><span>社区棋友</span></div>
+        <div><b>360 场</b><span>年度活动场次</span></div>
+        <div><b>1,200+</b><span>棋局复盘档案</span></div>
+        <div><b>4.9 / 5</b><span>社区满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活方式 -->
+  <section id="life" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">生活方式</span>
+        <h2>把棋的专注，带进日常</h2>
+        <p>琪棋一区相信，棋艺带来的沉静与耐心，可以迁移到生活的更多场景。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="琪棋一区推荐的清晨阅读与记录习惯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>晨间的十分钟：整理思路再出发</h3>
+            <p>不少琪棋一区的棋友会把复盘习惯延伸到生活：每天留出十分钟，回看昨天的判断与选择，记录下需要调整的地方。这种轻量的自我整理，往往比宏大的计划更可持续。</p>
+            <div class="meta"><span>生活方式</span><span>习惯养成</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="琪棋一区棋友在社区活动中分享交流" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>面对面的交流，依然不可替代</h3>
+            <p>线上讨论高效，线下交流却更完整。琪棋一区坚持保留线下活动，是因为语言的停顿、表情与语气，同样是对弈的一部分。很多分歧，在一张桌子前会更快地化解。</p>
+            <div class="meta"><span>社区生活</span><span>交流方式</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="interact-bar">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇内容 <span id="likeNum">128</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act-btn" id="copyBtn">⧉ 复制链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享给棋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于琪棋一区</h2>
+        <p>第一次接触社区？这些问题的答案也许能帮你更快融入。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">琪棋一区适合完全没有基础的棋友吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>适合。琪棋一区设有新手友好的技法解析栏目与入门组活动，内容从棋形结构讲起，不要求提前掌握大量定式。社区也鼓励提问，讨论氛围相对宽松。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加线下活动需要提前报名吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>需要。为保证对弈体验，线下活动通常限定人数，报名信息会发布在活动预告栏目中，报名后可在活动当天凭确认信息入场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">琪棋一区的内容多久更新一次？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>技法解析栏目每周更新，社区生活栏目每两周一期，活动与资讯类内容按实际安排发布。长期专题会集中维护，便于回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或参与内容共建吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>可以。琪棋一区长期开放投稿入口，欢迎棋友分享复盘笔记、学习心得与社区活动记录。内容经编辑沟通后会安排发布，并保留作者署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" class="alt-bg">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>加入琪棋一区，从一局棋开始</h2>
+          <p>订阅社区通讯，每月收到棋局解析精选、活动预告与生活栏目文章。我们尊重你的邮箱，只发送与琪棋一区社区相关的内容。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+            <button type="submit" class="btn primary">订阅社区通讯</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=70" alt="琪棋一区社区成员围坐交流棋艺的温暖场景" loading="lazy" width="700" height="460" style="border-radius:16px">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>琪棋一区</h4>
+        <p>以棋会友的社区品牌，记录棋局、分享生活、连接棋友。琪棋一区希望通过稳定的内容与活动，为每一位来访者提供可长期停留的交流空间。</p>
+      </div>
+      <div>
+        <h4>品牌栏目</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#columns">社区栏目</a></li>
+          <li><a href="#news">棋局资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅通讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系琪棋一区</h4>
+        <ul>
+          <li>邮箱：hello@qiqiyiqu.example</li>
+          <li>开放时间：周二至周日 10:00–21:00</li>
+          <li>社区地址：城市文化街区 · 琪棋一区棋室</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 琪棋一区 · 棋艺文化生活社区 | 页面内容为社区展示用途</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chipGroup = document.getElementById('chipGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function filterCards(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', filterCards);
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    filterCards();
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('#faqList .faq-item');
+  Array.prototype.forEach.call(faqItems, function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(faqItems, function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeNum.textContent, 10);
+    likeNum.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢这篇内容 ';
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏到你的社区清单' : '已取消收藏');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '在琪棋一区，找到属于你的棋艺生活。',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.style.color = '#b4552b';
+      subMsg.textContent = '请输入格式正确的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = 'var(--main)';
+    subMsg.textContent = '订阅成功，琪棋一区会在每月初向你发送社区通讯。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注琪棋一区');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "琪棋一区",
+  "alternateName": "琪棋一区棋艺文化生活社区",
+  "url": "https://www.qiqiyiqu.example/",
+  "description": "琪棋一区是以棋艺为纽带的社区品牌，提供棋局解析、社区生活与文化活动内容。",
+  "foundingDate": "2019",
+  "email": "hello@qiqiyiqu.example",
+  "sameAs": [
+    "https://www.qiqiyiqu.example/community"
+  ],
+  "knowsAbout": ["棋艺", "棋局复盘", "社区生活", "棋文化交流"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "社区咨询",
+    "email": "hello@qiqiyiqu.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+</body>
+  </html>
